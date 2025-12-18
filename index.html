@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Promociones Rutas Terrestres Nacionales — 15% OFF</title>
+  <meta name="description" content="Promociones en rutas terrestres nacionales de Colombia. Obtén 15% de descuento en rutas seleccionadas. Oferta válida para clicks provenientes de anuncios de Google Ads." />
+  <style>
+    :root{
+      --bg:#0f172a;
+      --card:#0b1220;
+      --accent1:#ff7a18;
+      --accent2:#ff3d81;
+      --muted:rgba(255,255,255,0.75);
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;font-family:Inter,system-ui,Segoe UI,Roboto,Helvetica,Arial,sans-serif;background:linear-gradient(180deg,#071025 0%, #081228 60%);color:var(--muted)}
+
+    .container{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:3rem}
+    .card{width:100%;max-width:980px;background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));border-radius:18px;padding:2.25rem;box-shadow:0 10px 30px rgba(2,6,23,0.6);backdrop-filter: blur(6px);border:1px solid rgba(255,255,255,0.03);display:grid;grid-template-columns:1fr 420px;gap:1.5rem}
+
+    .hero{padding:0 0.5rem;display:flex;flex-direction:column;justify-content:center}
+    h1{margin:0;font-size:2.1rem;line-height:1.05;color:white}
+    p.lead{margin-top:0.75rem;color:var(--muted);font-size:1.02rem}
+
+    .features{margin-top:1.25rem;display:flex;gap:0.75rem;flex-wrap:wrap}
+    .pill{background:rgba(255,255,255,0.03);padding:0.45rem 0.75rem;border-radius:999px;font-size:0.90rem}
+
+    .panel{padding:1.25rem;border-radius:12px;background:linear-gradient(180deg, rgba(255,255,255,0.01), rgba(255,255,255,0.005));display:flex;flex-direction:column;align-items:center;justify-content:center}
+    .price{font-weight:700;font-size:2rem;color:var(--accent1);margin:0.35rem 0}
+    .sub{font-size:0.95rem;color:var(--muted);margin-bottom:1rem}
+
+    /* CTA */
+    .cta-wrap{display:flex;align-items:center;justify-content:center;width:100%}
+    #cta-button{appearance:none;border:0;padding:1rem 1.6rem;border-radius:14px;font-size:1.05rem;font-weight:700;cursor:pointer;outline:none;box-shadow:0 8px 30px rgba(255,61,129,0.12);background:linear-gradient(90deg,var(--accent1),var(--accent2));color:white;transform:translateZ(0);transition:transform .18s ease,box-shadow .18s ease}
+    #cta-button:active{transform:translateY(1px) scale(.997)}
+
+    /* pulse ring */
+    .cta-wrap .pulse{position:absolute;width:280px;height:280px;border-radius:50%;filter:blur(28px);opacity:0.22;z-index:-1;background:radial-gradient(circle at 30% 30%, rgba(255,122,24,0.95), rgba(255,61,129,0.6));mix-blend-mode:screen}
+    .cta-container{position:relative;display:inline-block}
+
+    /* small note when not redirecting */
+    .note{margin-top:0.9rem;font-size:0.89rem;color:rgba(255,255,255,0.7);text-align:center}
+    .note .badge{display:inline-block;background:rgba(255,255,255,0.04);padding:0.25rem 0.6rem;border-radius:999px;font-weight:600;margin-right:0.5rem}
+
+    /* disabled state */
+    #cta-button[aria-disabled="true"]{cursor:not-allowed;filter:grayscale(.08) opacity(.95);box-shadow:none}
+
+    footer{margin-top:1.1rem;font-size:0.82rem;color:rgba(255,255,255,0.55)}
+
+    @media (max-width:920px){
+      .card{grid-template-columns:1fr;max-width:720px}
+      .panel{order:-1}
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <article class="card" role="main">
+      <section class="hero">
+        <div style="display:flex;align-items:center;gap:.75rem;margin-bottom:.7rem">
+          <div style="background:linear-gradient(90deg,var(--accent1),var(--accent2));padding:.45rem;border-radius:10px;font-weight:800;color:white">15% OFF</div>
+          <div style="font-size:.95rem;color:var(--muted)">Promoción por tiempo limitado</div>
+        </div>
+
+        <h1>Viaja por Colombia en rutas terrestres — <span style="color:var(--accent2)">ahorra 15%</span></h1>
+        <p class="lead">Descubre rutas seguras y cómodas entre las principales ciudades y regiones del país. Promociones especiales aplicables a boletos seleccionados — válida solo para clics provenientes de anuncios en Google Ads.</p>
+
+        <div class="features" aria-hidden="true">
+          <div class="pill">Rutas: Bogotá - Medellín, Bogotá - Cali, Medellín - Cartagena</div>
+          <div class="pill">Boletos con seguro básico incluido</div>
+          <div class="pill">Pagos seguros y asistencia 24/7</div>
+        </div>
+
+        <footer>
+          <div>Consulta términos y condiciones al hacer clic en el botón de la oferta.</div>
+        </footer>
+      </section>
+
+      <aside class="panel" aria-labelledby="promo-title">
+        <div id="promo-title" style="font-weight:700;font-size:1.05rem">Promoción exclusiva</div>
+        <div class="price">15% de descuento</div>
+        <div class="sub">Aplica en rutas terrestres nacionales seleccionadas</div>
+
+        <div class="cta-wrap">
+          <div class="cta-container">
+            <div class="pulse" aria-hidden="true"></div>
+            <button id="cta-button" aria-disabled="true" title="Promoción solo válida cuando vienes desde un anuncio">¡Aprovechar oferta ahora!</button>
+          </div>
+        </div>
+
+        <div class="note" id="note">
+          <span class="badge">Importante</span>
+          Si accediste directamente a esta página, el botón no te redirigirá. La redirección solo ocurre cuando vienes desde un anuncio en Google Ads.
+        </div>
+      </aside>
+    </article>
+  </main>
+
+  <script>
+    (function(){
+      // Detecta si la entrada proviene de Google Ads.
+      // Estrategias: 1) Presencia del parámetro 'gclid' en la URL (típico en campañas de Google Ads),
+      // 2) referrer que contenga dominios relacionados con Google Ads/AdServices/Doubleclick.
+
+      function isGoogleAdsClick(){
+        try{
+          var params = new URLSearchParams(location.search);
+          if (params.has('gclid')) return true; // forma más segura
+
+          var ref = document.referrer || '';
+          if (!ref) return false; // acceso directo, no referrer
+
+          // patrones comunes que indican tráfico desde anuncios de Google
+          var patterns = /(googleadservices|doubleclick\.net|adservice\.google|google\.com\/aclk|pagead\/lvz|googleads)\b/i;
+          if (patterns.test(ref)) return true;
+
+          // en algunos casos el referrer es google.com y no específico — admitimos 'google.com' con ciertos query params
+          try{
+            var rUrl = new URL(ref);
+            if (rUrl.hostname && /(^|\.)google\.com$/i.test(rUrl.hostname)){
+              // si el referrer tiene parámetros que suelen venir en clicks (ex: 'sa', 'ved') lo consideramos
+              if (rUrl.search) return /ved=|sa=|usg=/.test(rUrl.search);
+            }
+          } catch(e){/* ignore invalid ref */}
+
+          return false;
+        }catch(e){
+          return false;
+        }
+      }
+
+      var cta = document.getElementById('cta-button');
+      var note = document.getElementById('note');
+      var fromAds = isGoogleAdsClick();
+
+      if (fromAds){
+        // habilita redirección y cambio visual
+        cta.setAttribute('aria-disabled','false');
+        cta.title = 'Redirigir a la página de compra (index.html)';
+        // opción: añadir pulso más notorio
+        cta.style.boxShadow = '0 12px 40px rgba(255,61,129,0.28)';
+
+        cta.addEventListener('click', function(){
+          // Protección extra: volver a verificar antes de redirigir
+          if (isGoogleAdsClick()){
+            // redirige a index.html (ruta relativa)
+            window.location.href = 'index.html';
+          } else {
+            // si por alguna razón ya no se detecta, evitar redirección
+            alert('No se detectó una entrada válida desde Google Ads.');
+          }
+        });
+
+        // actualizar nota informativa
+        note.innerHTML = '<span class="badge">Listo</span> Tu clic proviene de un anuncio. Serás redirigido a la página de compra.';
+      } else {
+        // mantener deshabilitado — agregar ayuda al clic: mostrar pequeño tooltip o modal breve
+        cta.setAttribute('aria-disabled','true');
+        cta.addEventListener('click', function(e){
+          e.preventDefault();
+          // animación de feedback visual rápida
+          cta.animate([{transform:'scale(1)'},{transform:'scale(.98)'},{transform:'scale(1)'}],{duration:260,easing:'ease-out'});
+
+          // Mensaje no intrusivo
+          var prev = document.getElementById('promo-msg');
+          if (prev){
+            prev.remove();
+          }
+          var msg = document.createElement('div');
+          msg.id = 'promo-msg';
+          msg.style.marginTop = '10px';
+          msg.style.fontSize = '0.92rem';
+          msg.style.color = 'rgba(255,255,255,0.9)';
+          msg.textContent = 'Esta promoción se activa solo cuando accedes desde un anuncio en Google Ads. Si llegaste desde un anuncio, por favor asegúrate de no haber eliminado los parámetros de la URL.';
+          note.parentNode.appendChild(msg);
+          setTimeout(function(){ try{ msg.remove(); }catch(e){} },6000);
+        });
+      }
+
+      // Nota para desarrolladores: si usas redirecciones del servidor o mapeo de UTM, puedes
+      // adaptar la detección para buscar UTM específicos o cookies colocadas por tu landing.
+
+    })();
+  </script>
+</body>
+</html>
